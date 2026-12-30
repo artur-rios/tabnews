@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/artur-rios/clone-tabnews#readme",
   "dependencies": {
-    "next": "^15.5.29",
+    "next": "^16.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
