@@ -8,9 +8,9 @@
 
 checks:
   lint: # npm ci, then the repository's own lint:check (prettier --check .), in .nvmrc's Node 18 (hydrogen)
-    image: node:18.20.8-alpine3.21@sha256:8d6421d663b4c28fd3ebc498332f249011d118945588d0a35cb9bc4b8ca09d9e
+    image: node:26.15.1-alpine3.24@sha256:dd6f241b9c59c6b93629e3b597f4581a834bce342b9834a68cd6cb264abe113f
     run: ci/lint.sh
 
   build: # npm ci, then next build (the repository has no tests), in the same Node
-    image: node:18.20.8-alpine3.21@sha256:8d6421d663b4c28fd3ebc498332f249011d118945588d0a35cb9bc4b8ca09d9e
+    image: node:26.15.1-alpine3.24@sha256:dd6f241b9c59c6b93629e3b597f4581a834bce342b9834a68cd6cb264abe113f
     run: ci/build.sh
